@@ -1,72 +1,9 @@
 {
   "source": "UKHO ADMIRALTY Tidal API",
   "stationId": "0025",
-  "generatedAt": "2026-12-01T23:55:20.734Z",
+  "generatedAt": "2026-12-03T05:04:31.118Z",
   "rawShape": "array",
   "events": [
-    {
-      "EventType": "LowWater",
-      "DateTime": "2026-12-01T04:37:21",
-      "IsApproximateTime": false,
-      "Height": 1.870625888774495,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-01T00:00:00"
-    },
-    {
-      "EventType": "HighWater",
-      "DateTime": "2026-12-01T11:21:25.4",
-      "IsApproximateTime": false,
-      "Height": 4.490711102208022,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-01T00:00:00"
-    },
-    {
-      "EventType": "LowWater",
-      "DateTime": "2026-12-01T17:20:24",
-      "IsApproximateTime": false,
-      "Height": 1.8048467952830665,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-01T00:00:00"
-    },
-    {
-      "EventType": "HighWater",
-      "DateTime": "2026-12-02T00:07:58.367",
-      "IsApproximateTime": false,
-      "Height": 4.10654746548403,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-02T00:00:00"
-    },
-    {
-      "EventType": "LowWater",
-      "DateTime": "2026-12-02T05:44:33",
-      "IsApproximateTime": false,
-      "Height": 2.0299581684483083,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-02T00:00:00"
-    },
-    {
-      "EventType": "HighWater",
-      "DateTime": "2026-12-02T12:29:13.417",
-      "IsApproximateTime": false,
-      "Height": 4.34884422910048,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-02T00:00:00"
-    },
-    {
-      "EventType": "LowWater",
-      "DateTime": "2026-12-02T18:29:27.75",
-      "IsApproximateTime": false,
-      "Height": 1.916065119298087,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-02T00:00:00"
-    },
     {
       "EventType": "HighWater",
       "DateTime": "2026-12-03T01:15:46.383",
@@ -246,6 +183,69 @@
       "IsApproximateHeight": false,
       "Filtered": false,
       "Date": "2026-12-07T00:00:00"
+    },
+    {
+      "EventType": "HighWater",
+      "DateTime": "2026-12-08T05:26:05",
+      "IsApproximateTime": false,
+      "Height": 4.717042317501023,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2026-12-08T00:00:00"
+    },
+    {
+      "EventType": "LowWater",
+      "DateTime": "2026-12-08T11:18:44.75",
+      "IsApproximateTime": false,
+      "Height": 1.4585558505120715,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2026-12-08T00:00:00"
+    },
+    {
+      "EventType": "HighWater",
+      "DateTime": "2026-12-08T17:44:46",
+      "IsApproximateTime": false,
+      "Height": 4.593162837125043,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2026-12-08T00:00:00"
+    },
+    {
+      "EventType": "LowWater",
+      "DateTime": "2026-12-08T23:36:06.05",
+      "IsApproximateTime": false,
+      "Height": 1.4469609184236927,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2026-12-08T00:00:00"
+    },
+    {
+      "EventType": "HighWater",
+      "DateTime": "2026-12-09T06:01:29",
+      "IsApproximateTime": false,
+      "Height": 4.804911557350138,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2026-12-09T00:00:00"
+    },
+    {
+      "EventType": "LowWater",
+      "DateTime": "2026-12-09T11:56:20.9",
+      "IsApproximateTime": false,
+      "Height": 1.4262174639154097,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2026-12-09T00:00:00"
+    },
+    {
+      "EventType": "HighWater",
+      "DateTime": "2026-12-09T18:20:10",
+      "IsApproximateTime": false,
+      "Height": 4.60825675229902,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2026-12-09T00:00:00"
     }
   ]
 }
