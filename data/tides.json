@@ -1,45 +1,9 @@
 {
   "source": "UKHO ADMIRALTY Tidal API",
   "stationId": "0025",
-  "generatedAt": "2026-12-11T21:59:35.745Z",
+  "generatedAt": "2026-12-12T20:46:09.055Z",
   "rawShape": "array",
   "events": [
-    {
-      "EventType": "LowWater",
-      "DateTime": "2026-12-11T00:39:44.8",
-      "IsApproximateTime": false,
-      "Height": 1.509983091994509,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-11T00:00:00"
-    },
-    {
-      "EventType": "HighWater",
-      "DateTime": "2026-12-11T07:11:28.7",
-      "IsApproximateTime": false,
-      "Height": 4.8317283156522715,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-11T00:00:00"
-    },
-    {
-      "EventType": "LowWater",
-      "DateTime": "2026-12-11T13:01:03",
-      "IsApproximateTime": false,
-      "Height": 1.5121617908481104,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-11T00:00:00"
-    },
-    {
-      "EventType": "HighWater",
-      "DateTime": "2026-12-11T19:30:42",
-      "IsApproximateTime": false,
-      "Height": 4.527813153801759,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-11T00:00:00"
-    },
     {
       "EventType": "LowWater",
       "DateTime": "2026-12-12T01:09:27",
@@ -255,6 +219,33 @@
       "IsApproximateHeight": false,
       "Filtered": false,
       "Date": "2026-12-17T00:00:00"
+    },
+    {
+      "EventType": "LowWater",
+      "DateTime": "2026-12-18T05:24:36",
+      "IsApproximateTime": false,
+      "Height": 2.248217665436062,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2026-12-18T00:00:00"
+    },
+    {
+      "EventType": "HighWater",
+      "DateTime": "2026-12-18T12:02:54.783",
+      "IsApproximateTime": false,
+      "Height": 4.154280084336539,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2026-12-18T00:00:00"
+    },
+    {
+      "EventType": "LowWater",
+      "DateTime": "2026-12-18T18:15:00",
+      "IsApproximateTime": false,
+      "Height": 2.1210887630818913,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2026-12-18T00:00:00"
     }
   ]
 }
