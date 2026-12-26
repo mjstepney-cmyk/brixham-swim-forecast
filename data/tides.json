@@ -1,45 +1,9 @@
 {
   "source": "UKHO ADMIRALTY Tidal API",
   "stationId": "0025",
-  "generatedAt": "2026-12-25T12:16:29.764Z",
+  "generatedAt": "2026-12-26T11:43:01.234Z",
   "rawShape": "array",
   "events": [
-    {
-      "EventType": "LowWater",
-      "DateTime": "2026-12-25T00:14:40.267",
-      "IsApproximateTime": false,
-      "Height": 1.0552226461043837,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-25T00:00:00"
-    },
-    {
-      "EventType": "HighWater",
-      "DateTime": "2026-12-25T06:50:14",
-      "IsApproximateTime": false,
-      "Height": 5.169973580205622,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-25T00:00:00"
-    },
-    {
-      "EventType": "LowWater",
-      "DateTime": "2026-12-25T12:43:36.267",
-      "IsApproximateTime": false,
-      "Height": 0.8995607264020135,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-25T00:00:00"
-    },
-    {
-      "EventType": "HighWater",
-      "DateTime": "2026-12-25T19:22:36.4",
-      "IsApproximateTime": false,
-      "Height": 4.9136380095465,
-      "IsApproximateHeight": false,
-      "Filtered": false,
-      "Date": "2026-12-25T00:00:00"
-    },
     {
       "EventType": "LowWater",
       "DateTime": "2026-12-26T01:03:09",
@@ -246,6 +210,42 @@
       "IsApproximateHeight": false,
       "Filtered": false,
       "Date": "2026-12-31T00:00:00"
+    },
+    {
+      "EventType": "HighWater",
+      "DateTime": "2027-01-01T00:18:05.533",
+      "IsApproximateTime": false,
+      "Height": 4.105732110670884,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2027-01-01T00:00:00"
+    },
+    {
+      "EventType": "LowWater",
+      "DateTime": "2027-01-01T05:57:09",
+      "IsApproximateTime": false,
+      "Height": 1.9891550471444142,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2027-01-01T00:00:00"
+    },
+    {
+      "EventType": "HighWater",
+      "DateTime": "2027-01-01T12:38:19.867",
+      "IsApproximateTime": false,
+      "Height": 4.191798856615969,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2027-01-01T00:00:00"
+    },
+    {
+      "EventType": "LowWater",
+      "DateTime": "2027-01-01T18:33:19.15",
+      "IsApproximateTime": false,
+      "Height": 2.0184488129214264,
+      "IsApproximateHeight": false,
+      "Filtered": false,
+      "Date": "2027-01-01T00:00:00"
     }
   ]
 }
